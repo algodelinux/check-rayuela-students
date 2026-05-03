@@ -1,6 +1,6 @@
 # 📂 check-rayuela-students
 
-Este script en **Perl** permite identificar y generar archivos de limpieza para aquellos alumnos que ya no forman parte de **Rayuela** (el sistema de gestión educativa de Extremadura) pero que aún mantienen cuentas activas en el servidor **LDAP** del centro.
+Este script en **Perl** permite identificar y generar archivos de limpieza para aquellos alumnos que no se encuentran en el fichero de exportación de datos de **Rayuela** (el sistema de gestión educativa de Extremadura) pero que aún mantienen cuentas activas en el servidor **LDAP** del centro.
 
 ---
 
